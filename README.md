@@ -6,6 +6,10 @@
 
 ⬇️ **[Download](../../releases)**
 
+<a href="https://youtu.be/M4Qhl3xobQg"><img src="images/video_thumbnail.png" width="640" alt="Watch the Race Engineer video on YouTube"></a>
+
+▶️ [Watch the video on YouTube · Guarda il video su YouTube](https://youtu.be/M4Qhl3xobQg)
+
 ---
 
 ## English
