@@ -1,0 +1,179 @@
+RACE ENGINEER for Automobilista 2 - User guide (English)
+=========================================================
+
+Race Engineer is a voice race engineer for Automobilista 2 (AMS2).
+It reads the live telemetry from SimHub, talks to you on the radio
+(fuel, gaps, damage, weather, penalties, blue flags...) and answers
+your questions using Google Gemini.
+The engineer is called "Bob" by default.
+
+Languages: English, Italiano, Português (Brasil), Español (beta).
+This is a fan-made project, not affiliated with Reiza Studios,
+SimHub, Google or Microsoft.
+
+
+1. WHAT YOU NEED
+----------------
+- Windows 10 or 11, 64-bit.
+- Automobilista 2, with shared memory turned on:
+  AMS2 > Options > System > Shared Memory = "Project CARS 2".
+- SimHub (free, simhubdash.com), running while you drive.
+  Race Engineer reads SimHub on http://localhost:8888 (SimHub's
+  default web server port).
+- A microphone and an internet connection.
+- A free Google AI Studio API key (see step 3).
+- Microsoft Edge WebView2 Runtime. It is already part of Windows 11;
+  on Windows 10 install it from Microsoft if the app shows a blank
+  window.
+
+
+2. INSTALL
+----------
+1. Unzip the archive into any folder.
+2. Start RaceEngineer.exe.
+3. The app is not digitally signed, so Windows may say
+   "Windows protected your PC". Click "More info" > "Run anyway".
+   Some antivirus programs may also warn about it.
+
+Settings and log are saved in:
+%LOCALAPPDATA%\RaceEngineerAMS2
+
+
+3. FIRST SETUP
+--------------
+1. Language: choose it in the menu at the top right.
+2. Engineer name: "Bob" by default. This is also the word you say to
+   call him.
+3. Google AI Studio API key:
+   - go to https://aistudio.google.com, sign in with a Google account
+     and choose "Get API key";
+   - create a key and paste it in the app.
+   Google offers a free tier with usage limits.
+4. Engineer voice: pick a voice for your language.
+   If the list only shows "Default system voice", Windows has no voice
+   for that language (see chapter 7).
+5. Speed, Pitch and Volume of the voice.
+6. "Game auto-ducking": lowers the game volume while Bob is talking.
+   If you use Discord, it is muted while you talk to Bob and while Bob
+   is talking, then restored (your own microphone stays open).
+
+Everything is saved automatically.
+
+
+4. HOW TO TALK TO BOB
+---------------------
+1. Click RADIO (the button turns red: the radio is on).
+2. Say "Bob", then your question, then finish with "Over".
+   Example: "Bob, how much fuel do I need? Over"
+3. "Over" must be the LAST word of the sentence.
+   If you don't say it, the message is sent after 15 seconds of silence.
+
+Bob answers questions on setup, driving, strategy, fuel, tyres and
+weather, using the live telemetry. Answers need a few seconds; you
+may hear "Stand by" first.
+Outside the race you can ask him anything. During the race, if you go
+off topic, he will tell you to focus on driving.
+
+The radio never reopens by itself: call Bob again to talk again.
+You can answer without saying "Bob" only after a big crash or heavy
+damage, when he is the one asking you a question.
+
+
+5. QUICK COMMANDS
+-----------------
+These are answered instantly. If you use other words, the AI works out
+which command you want:
+- "Bob, I'm pitting this lap. Over"       -> Bob waits for you in the pits
+- "Bob, I'll stay out. Over"              -> cancels the pit stop
+- "Bob, what's my lap time? Over"         -> last and best lap
+- "Bob, tell me the gaps. Over"           -> cars just ahead and behind
+- "Bob, where am I losing time? Over"     -> last lap vs best lap,
+                                             corner by corner
+- "Bob, tyre temperatures. Over"          -> all four tyres
+- "Bob, how much fuel do I need? Over"    -> fuel to add
+- "Bob, race summary. Over"               -> summary of the last race here
+- "Bob, the track is wet / dry. Over"     -> tells Bob the track state
+- "Bob, radio silence. Over"              -> stops the automatic messages
+- "Bob, enable alerts. Over"              -> turns them back on
+- "Bob, restart radio. Over"              -> if the microphone is stuck
+- "Bob, reset memory. Over"               -> clears the session memory
+                                             (saved fuel use is kept)
+- "Bob, never mind. Over"                 -> closes the radio
+
+Setup (practice and qualifying; Bob leaves it alone in the race):
+- describe the problem: "Bob, the rear steps out under braking. Over".
+  Bob suggests one change at a time; if the sentence is vague he asks
+  where in the corner it happens.
+- "Bob, try something else. Over"         -> the next fix
+- "Bob, I can change pressures and rear wing. Over"
+                                          -> he only suggests those items
+- "Bob, check the tyres. Over" (in the pits) -> pressures and camber
+- "Bob, setup test. Over"                 -> three laps, one change,
+                                             three more laps, comparison
+These are starting points: always test them on track.
+
+After a big crash Bob asks if you are OK:
+- "Yes, I'm fine" -> he gives you the damage report
+- "I need help"   -> he calls the medical team
+After heavy damage he asks if you want to continue:
+- "Box" / "I'll carry on" / "I retire"
+
+
+6. WHAT BOB SAYS ON HIS OWN
+---------------------------
+- Session briefing (practice, qualifying, race), while you are
+  stationary.
+- Before the start: how much fuel you need, if he already knows the fuel
+  use of that car on that track (he learns it from your laps).
+- Race update every 5 laps with gaps.
+- Positions gained or lost, new best lap.
+- Fuel and tyre strategy, low fuel warnings.
+- Contacts and damage, lost wheels, "Box box" when you need to pit.
+- Going off track, wheelspin, understeer and hot brakes (only a few
+  warnings per session).
+- If you lead with a good margin, he reminds you to manage it.
+- Penalties (drive through, stop and go).
+- Blue flags: when you are about to be lapped or are catching
+  a backmarker.
+- Rain, wet and drying track, tyre change advice.
+- Chequered flag and final position.
+
+
+7. WINDOWS VOICES
+-----------------
+Windows only has voices for the languages you installed.
+To add one:
+- Settings > Time & language > Speech > Add voices, or
+- open PowerShell as administrator and run ONE of these:
+  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~en-US~0.0.1.0"
+  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~it-IT~0.0.1.0"
+  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~pt-BR~0.0.1.0"
+  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~es-ES~0.0.1.0"
+Then restart the PC and choose the voice in the app.
+
+
+8. TROUBLESHOOTING
+------------------
+- Orange bar "SimHub not reachable on port 8888":
+  start SimHub and check that AMS2 shared memory is "Project CARS 2".
+- Bob speaks English with a strange accent: the selected voice is not
+  an English one. Pick an English voice in "Engineer voice".
+- Bob does not understand you: speak clearly, close with "Over" as the
+  last word, check the Windows microphone. Voice recognition is an
+  online Microsoft service: it needs internet.
+- "Gemini isn't answering, I haven't done anything": check the API key
+  and the internet connection, then try again in a moment.
+- LOG button: shows the latest events and opens the full log file.
+
+
+9. PRIVACY
+----------
+- Your questions and the telemetry are sent to Google Gemini to
+  generate the answers.
+- Voice recognition uses Microsoft's online speech service.
+- Your API key is stored only on your PC, in the settings file in
+  %LOCALAPPDATA%\RaceEngineerAMS2. Do not share that folder.
+- The log file contains what you said and the other drivers' names.
+
+Translations into Portuguese, Spanish and English were machine-assisted:
+please report any mistake.

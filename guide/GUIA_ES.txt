@@ -1,0 +1,182 @@
+RACE ENGINEER para Automobilista 2 - Guía de uso (Español)
+==========================================================
+
+Race Engineer es un ingeniero de pista por voz para Automobilista 2
+(AMS2). Lee la telemetría en directo desde SimHub, te habla por la radio
+(combustible, diferencias, daños, tiempo, penalizaciones, banderas
+azules...) y responde a tus preguntas con Google Gemini.
+El ingeniero se llama "Bob" por defecto.
+
+Idiomas: English, Italiano, Português (Brasil), Español (beta).
+Es un proyecto de aficionado, sin relación con Reiza Studios, SimHub,
+Google ni Microsoft.
+
+
+1. QUÉ NECESITAS
+----------------
+- Windows 10 u 11 de 64 bits.
+- Automobilista 2 con la memoria compartida activada:
+  AMS2 > Opciones > Sistema > Memoria compartida = "Project CARS 2".
+- SimHub (gratuito, simhubdash.com), abierto mientras conduces.
+  Race Engineer lee SimHub en http://localhost:8888 (el puerto
+  predeterminado del servidor web de SimHub).
+- Un micrófono y conexión a internet.
+- Una clave de API gratuita de Google AI Studio (mira el paso 3).
+- Microsoft Edge WebView2 Runtime. Ya viene con Windows 11; en
+  Windows 10, si la aplicación muestra una ventana en blanco, instálalo
+  desde la web de Microsoft.
+
+
+2. INSTALACIÓN
+--------------
+1. Descomprime el archivo zip en cualquier carpeta.
+2. Abre RaceEngineer.exe.
+3. La aplicación no tiene firma digital, así que Windows puede mostrar
+   "Windows protegió su PC". Haz clic en "Más información" >
+   "Ejecutar de todas formas". Algún antivirus también puede avisar.
+
+Los ajustes y el registro se guardan en:
+%LOCALAPPDATA%\RaceEngineerAMS2
+
+
+3. PRIMERA CONFIGURACIÓN
+------------------------
+1. Idioma: elígelo en el menú de arriba a la derecha.
+2. Nombre del ingeniero: "Bob" por defecto. También es la palabra con
+   la que lo llamas.
+3. Clave de API de Google AI Studio:
+   - entra en https://aistudio.google.com, inicia sesión con una cuenta
+     de Google y elige "Get API key";
+   - crea una clave y pégala en la aplicación.
+   Google ofrece un plan gratuito con límites de uso.
+4. Voz del ingeniero: elige una voz en español.
+   Si la lista solo muestra "Voz predeterminada del sistema", Windows no
+   tiene ninguna voz en español (mira el capítulo 7).
+5. Velocidad, Tono y Volumen de la voz.
+6. "Bajar sonido del juego": baja el volumen del juego mientras Bob
+   habla. Si usas Discord, se silencia mientras hablas con Bob y mientras
+   Bob habla, y después vuelve como antes (tu micrófono sigue abierto).
+
+Todo se guarda automáticamente.
+
+
+4. CÓMO HABLAR CON BOB
+----------------------
+1. Haz clic en RADIO (el botón se pone rojo: la radio está encendida).
+2. Di "Bob", después la pregunta, y termina con "Cierro".
+   Ejemplo: "Bob, ¿cuánto combustible necesito? Cierro"
+3. "Cierro" tiene que ser la ÚLTIMA palabra de la frase.
+   Si no lo dices, el mensaje se envía después de 15 segundos de
+   silencio.
+
+Bob responde sobre reglaje, conducción, estrategia, combustible,
+neumáticos y tiempo usando la telemetría. La respuesta tarda unos
+segundos: antes puedes oír "Espera".
+Fuera de la carrera puedes preguntarle lo que quieras. En carrera, si te
+sales del tema, te dirá que pienses en conducir.
+
+La radio nunca se vuelve a abrir sola: para hablar otra vez, llama a Bob.
+Solo puedes responder sin decir "Bob" después de un golpe fuerte o de
+daños graves, cuando es él quien te hace una pregunta.
+
+
+5. COMANDOS RÁPIDOS
+-------------------
+Tienen respuesta inmediata. Si usas otras palabras, la inteligencia
+artificial entiende qué comando quieres:
+- "Bob, entro en boxes. Cierro"                -> Bob te espera en boxes
+- "Bob, me quedo en pista. Cierro"             -> cancela la parada
+- "Bob, ¿cuál es mi tiempo de vuelta? Cierro"  -> última y mejor vuelta
+- "Bob, dime las diferencias. Cierro"          -> coches de delante y de detrás
+- "Bob, ¿dónde estoy perdiendo tiempo? Cierro" -> última vuelta contra la mejor,
+                                                  curva a curva
+- "Bob, temperatura de los neumáticos. Cierro" -> los cuatro neumáticos
+- "Bob, ¿cuánto combustible necesito? Cierro"  -> litros que debes cargar
+- "Bob, resumen de la carrera. Cierro"         -> resumen de la última carrera aquí
+- "Bob, pista mojada / pista seca. Cierro"     -> informa del estado de la pista
+- "Bob, silencio en la radio. Cierro"          -> para los mensajes automáticos
+- "Bob, reactivar avisos. Cierro"              -> los vuelve a encender
+- "Bob, reiniciar radio. Cierro"               -> si el micrófono se bloquea
+- "Bob, borrar memoria. Cierro"                -> borra la memoria de la sesión
+                                                  (el consumo guardado se conserva)
+- "Bob, déjalo. Cierro"                        -> cierra la radio
+
+Reglaje (entrenamientos libres y clasificación; en carrera Bob no lo toca):
+- describe el problema: "Bob, se va la trasera en la frenada. Cierro".
+  Bob propone un cambio cada vez; si la frase es vaga, te pregunta en qué
+  punto de la curva pasa.
+- "Bob, prueba otra cosa. Cierro"              -> la siguiente solución
+- "Bob, puedo cambiar presiones y alerón trasero. Cierro"
+                                               -> propone solo esos ajustes
+- "Bob, revisa los neumáticos. Cierro" (en boxes) -> presiones y caída
+- "Bob, prueba de reglaje. Cierro"             -> tres vueltas, un cambio,
+                                                  otras tres vueltas y comparación
+Son puntos de partida: pruébalos siempre en la pista.
+
+Después de un golpe fuerte Bob te pregunta si estás bien:
+- "Sí, estoy bien" -> te da el informe de daños
+- "Ayuda"          -> llama al equipo médico
+Después de daños graves te pregunta si quieres continuar:
+- "Entro en boxes" / "Sigo" / "Me retiro"
+
+
+6. QUÉ DICE BOB POR SU CUENTA
+-----------------------------
+- Briefing de la sesión (entrenamientos, clasificación, carrera), con el
+  coche parado.
+- Antes de la salida: cuántos litros necesitas, si ya conoce el consumo de
+  ese coche en ese circuito (lo aprende de tus vueltas).
+- Actualización de carrera cada 5 vueltas con las diferencias.
+- Puestos ganados o perdidos, nueva mejor vuelta.
+- Estrategia de combustible y neumáticos, reserva.
+- Contactos y daños, rueda perdida, "Box box" cuando tienes que entrar.
+- Salidas de pista, patinaje, subviraje y frenos calientes (pocos avisos
+  por sesión).
+- Si vas primero con buen margen, te recuerda que administres.
+- Penalizaciones (drive through, stop and go).
+- Banderas azules: cuando están a punto de doblarte o alcanzas a un
+  doblado.
+- Lluvia, pista mojada o que se seca, cambio de neumáticos.
+- Bandera a cuadros y posición final.
+
+
+7. VOCES DE WINDOWS
+-------------------
+Windows solo tiene las voces de los idiomas instalados. Para añadir una:
+- Configuración > Hora e idioma > Voz > Agregar voces, o
+- abre PowerShell como administrador y ejecuta UNO de estos comandos
+  (español de España o de México):
+  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~es-ES~0.0.1.0"
+  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~es-MX~0.0.1.0"
+Después reinicia el PC y elige la voz en la aplicación.
+
+
+8. PROBLEMAS FRECUENTES
+-----------------------
+- Barra naranja "SimHub no accesible en el puerto 8888":
+  abre SimHub y comprueba que la memoria compartida de AMS2 esté en
+  "Project CARS 2".
+- Bob habla con un acento raro: la voz elegida no es del idioma
+  seleccionado. Elige la correcta en "Voz del ingeniero".
+- Bob no te entiende: habla claro, termina con "Cierro" como última
+  palabra y comprueba el micrófono de Windows. El reconocimiento de voz
+  es un servicio en línea de Microsoft: necesita internet.
+- "Gemini no responde, no he hecho nada": comprueba la clave de API y la
+  conexión, y prueba otra vez dentro de un momento.
+- Botón LOG: muestra los últimos eventos y abre el archivo de registro
+  completo.
+
+
+9. PRIVACIDAD
+-------------
+- Tus preguntas y la telemetría se envían a Google Gemini para generar
+  las respuestas.
+- El reconocimiento de voz usa el servicio en línea de Microsoft.
+- Tu clave de API se queda solo en tu PC, en el archivo de ajustes de
+  %LOCALAPPDATA%\RaceEngineerAMS2. No compartas esa carpeta.
+- El archivo de registro contiene lo que has dicho y los nombres de los
+  demás pilotos.
+
+El español está en fase beta: las traducciones se han hecho con ayuda de
+herramientas automáticas. Si encuentras una frase rara o un comando que
+Bob no entiende, avisa, por favor.
