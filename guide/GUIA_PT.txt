@@ -1,181 +1,54 @@
-RACE ENGINEER para Automobilista 2 - Guia de uso (Português do Brasil)
-======================================================================
-
-O Race Engineer é um engenheiro de pista por voz para o Automobilista 2
-(AMS2). Ele lê a telemetria ao vivo do SimHub, fala com você pelo rádio
-(combustível, diferenças, danos, clima, punições, bandeiras azuis...) e
-responde às suas perguntas usando o Google Gemini.
-O engenheiro se chama "Bob" por padrão.
-
-Idiomas: English, Italiano, Português (Brasil), Español (beta).
-É um projeto de fã, sem ligação com Reiza Studios, SimHub, Google ou
-Microsoft.
+﻿RACE 3NGINEER 3.0
+Um engenheiro de pista para o Automobilista 2: você fala com ele pelo rádio e ele responde com voz.
+Gratuito. Não é um produto da Reiza Studios.
 
 
-1. O QUE VOCÊ PRECISA
----------------------
-- Windows 10 ou 11, 64 bits.
-- Automobilista 2 com a memória compartilhada ativada:
-  AMS2 > Opções > Sistema > Memória compartilhada = "Project CARS 2".
-- SimHub (gratuito, simhubdash.com), aberto enquanto você pilota.
-  O Race Engineer lê o SimHub em http://localhost:8888 (a porta padrão
-  do servidor web do SimHub).
-- Um microfone e conexão com a internet.
-- Uma chave de API gratuita do Google AI Studio (veja o passo 3).
-- Microsoft Edge WebView2 Runtime. Já vem no Windows 11; no Windows 10,
-  se o app mostrar uma janela em branco, instale pelo site da Microsoft.
-
+1. O QUE É PRECISO
+- Windows 10 ou 11 de 64 bits, Automobilista 2 e um microfone.
+- Não precisa de SimHub nem de mais nada: os dados vêm direto do jogo.
+- Recomendada: a chave gratuita do Google Gemini. Sem ela funcionam as mensagens automáticas e os comandos rápidos; com ela você pode falar do seu jeito.
 
 2. INSTALAÇÃO
--------------
-1. Descompacte o arquivo zip em qualquer pasta.
-2. Abra o RaceEngineer.exe.
-3. O app não tem assinatura digital, então o Windows pode mostrar
-   "O Windows protegeu o computador". Clique em "Mais informações" >
-   "Executar assim mesmo". Alguns antivírus também podem avisar.
+- Extraia o zip em qualquer pasta e abra Race3ngineer.exe. Não há nada para instalar.
+- Se o Windows mostrar "O Windows protegeu o computador", escolha "Mais informações" e depois "Executar assim mesmo": isso acontece porque o programa não tem uma assinatura digital paga.
+- Se faltar o Microsoft WebView2, o programa avisa e abre a página para baixar.
 
-Configurações e log ficam salvos em:
-%LOCALAPPDATA%\RaceEngineerAMS2
+3. NO AUTOMOBILISTA 2
+- Opções, Sistema: coloque Memória compartilhada em "Project CARS 2".
 
+4. PRIMEIRA VEZ
+- Escolha o idioma, o nome do engenheiro, a chave do Gemini (dá para fazer depois) e como chamá-lo: com a voz ou com um botão do volante.
+- A chave é criada em https://aistudio.google.com/apikey com uma conta Google.
+- Em Configurações, "Testar o nome" verifica se o microfone entende o nome que você escolheu.
 
-3. PRIMEIRA CONFIGURAÇÃO
-------------------------
-1. Idioma: escolha no menu no canto superior direito.
-2. Nome do engenheiro: "Bob" por padrão. É também a palavra para
-   chamá-lo.
-3. Chave de API do Google AI Studio:
-   - acesse https://aistudio.google.com, entre com uma conta Google e
-     escolha "Get API key";
-   - crie uma chave e cole no app.
-   O Google oferece um plano gratuito com limites de uso.
-4. Voz do engenheiro: escolha uma voz em português.
-   Se a lista mostrar só "Voz padrão do sistema", o Windows não tem voz
-   em português (veja o capítulo 7).
-5. Velocidade, Tom e Volume da voz.
-6. "Abaixar som do jogo": diminui o volume do jogo enquanto o Bob fala.
-   Se você usa o Discord, ele fica mudo enquanto você fala com o Bob e
-   enquanto o Bob fala, depois volta ao normal (o seu microfone continua
-   aberto).
+5. NO RÁDIO
+- Com a voz: diga o nome, faça a pergunta e termine com "Câmbio".
+- Com o botão do volante: segure, fale depois do sinal e solte.
+- Quando ele fala por conta própria, você ouve um sinal no começo e outro no fim.
+- Exemplos: "diferenças", "quanto combustível preciso colocar?", "onde estou perdendo tempo?", "vou para os boxes nesta volta", "o volante está vibrando". A lista completa está na página Comandos.
 
-Tudo é salvo automaticamente.
+6. PROGRAMA DE TESTES (BETA)
+- Diga "quero começar um programa de testes": ele abre o programa e ouve os testes um de cada vez. Quando terminar, diga "é só isso". Você também pode escrevê-los na Mureta.
+- No treino livre ele diz qual teste fazer, conta as voltas boas e avisa quando tem o dado.
+- Você pode escolher o lugar: "no ponto 1 coloca o teste de acerto", "ponto 1 acerto".
+- Você pode dizer "qual teste vamos fazer?", "feito", "pula esse", "reiniciar o programa".
 
+7. TESTES DE ACERTO: ASSIM ELE APRENDE
+- No treino livre, diga o que o carro faz e depois "teste de acerto". Se você não disser um problema, ele procura nas primeiras voltas. Dê três voltas limpas, volte aos boxes, faça só a mudança que ele sugere e dê mais três voltas.
+- No fim ele pergunta se você fez a mudança e como está o carro: responda, por exemplo, "sim, melhor". Ele junta os tempos, o problema e a sua resposta, e salva para aquele carro e aquela pista.
+- A partir daí ele sugere primeiro as soluções que funcionaram e avisa sobre as que pioraram. Um teste é um indício, dois iguais valem mais.
+- Você pode dizer "o que você aprendeu sobre este carro?", "esqueça o último teste", "esqueça os testes de acerto".
 
-4. COMO FALAR COM O BOB
------------------------
-1. Clique em RADIO (o botão fica vermelho: o rádio está ligado).
-2. Diga "Bob", depois a pergunta, e termine com "Câmbio".
-   Exemplo: "Bob, quanto combustível preciso colocar? Câmbio"
-3. "Câmbio" precisa ser a ÚLTIMA palavra da frase.
-   Se você não disser, a mensagem é enviada após 15 segundos de
-   silêncio.
+8. O QUE SAI DO SEU PC
+- As perguntas e os dados do carro vão para o Google Gemini, sem os nomes dos outros pilotos. Com a chave gratuita, o Google pode usá-los para melhorar os seus produtos.
+- O áudio do microfone vai para o reconhecimento de voz da Microsoft.
+- A chave fica no seu PC, criptografada pelo Windows.
 
-O Bob responde sobre acerto, pilotagem, estratégia, combustível, pneus
-e clima usando a telemetria. A resposta leva alguns segundos: antes
-você pode ouvir "Aguarde".
-Fora da corrida você pode perguntar qualquer coisa. Na corrida, se você
-fugir do assunto, ele manda você pensar em pilotar.
+9. LIMITES CONHECIDOS
+- Os conselhos de acerto vêm de uma tabela conferida, mas ainda não foram confirmados na pista: mude uma coisa de cada vez. Ele aprende só com os testes de acerto, muda a ordem das soluções e não inventa outras.
+- O engenheiro não pode acionar os controles do jogo.
+- Inglês, espanhol e português estão em beta: nenhum falante nativo os revisou ainda. Correções são muito bem-vindas.
 
-O rádio nunca reabre sozinho: para falar de novo, chame o Bob outra vez.
-Você só pode responder sem dizer "Bob" depois de uma batida forte ou de
-danos graves, quando é ele que faz a pergunta.
-
-
-5. COMANDOS RÁPIDOS
--------------------
-Têm resposta imediata. Se você usar outras palavras, a inteligência
-artificial entende qual comando você quer:
-- "Bob, vou para os boxes nesta volta. Câmbio" -> o Bob te espera nos boxes
-- "Bob, fico na pista. Câmbio"                  -> cancela a parada
-- "Bob, qual é meu tempo de volta? Câmbio"      -> última e melhor volta
-- "Bob, me fala as diferenças. Câmbio"          -> carros logo à frente e atrás
-- "Bob, onde estou perdendo tempo? Câmbio"      -> última volta contra a melhor,
-                                                   curva a curva
-- "Bob, temperatura dos pneus. Câmbio"          -> os quatro pneus
-- "Bob, quanto combustível preciso colocar? Câmbio" -> litros a colocar
-- "Bob, resumo da corrida. Câmbio"              -> resumo da última corrida aqui
-- "Bob, pista molhada / pista seca. Câmbio"     -> informa o estado da pista
-- "Bob, silêncio no rádio. Câmbio"              -> para as mensagens automáticas
-- "Bob, reativar avisos. Câmbio"                -> liga de novo
-- "Bob, reiniciar rádio. Câmbio"                -> se o microfone travar
-- "Bob, zerar memória. Câmbio"                  -> zera a memória da sessão
-                                                   (o consumo salvo continua)
-- "Bob, deixa pra lá. Câmbio"                   -> fecha o rádio
-
-Acerto (treino livre e classificação; na corrida o Bob não mexe nele):
-- descreva o problema: "Bob, a traseira escapa na frenagem. Câmbio".
-  O Bob sugere uma mudança por vez; se a frase for vaga, ele pergunta em
-  que ponto da curva acontece.
-- "Bob, tenta outra coisa. Câmbio"              -> a próxima solução
-- "Bob, posso mudar pressões e asa traseira. Câmbio"
-                                                -> sugere só esses itens
-- "Bob, verifica os pneus. Câmbio" (nos boxes)  -> pressão e cambagem
-- "Bob, teste de acerto. Câmbio"                -> três voltas, uma mudança,
-                                                   mais três voltas e comparação
-São pontos de partida: teste sempre na pista.
-
-Depois de uma batida forte o Bob pergunta se você está bem:
-- "Sim, estou bem" -> ele passa o relatório dos danos
-- "Socorro"        -> ele aciona o resgate médico
-Depois de danos graves ele pergunta se você quer continuar:
-- "Box" / "Vou continuar" / "Desisto"
-
-
-6. O QUE O BOB FALA SOZINHO
----------------------------
-- Briefing da sessão (treino, classificação, corrida), com o carro parado.
-- Antes da largada: quantos litros você precisa, se ele já conhece o
-  consumo daquele carro naquela pista (ele aprende com as suas voltas).
-- Atualização da corrida a cada 5 voltas com as diferenças.
-- Posições ganhas ou perdidas, nova melhor volta.
-- Estratégia de combustível e pneus, reserva.
-- Contatos e danos, roda perdida, "Box box" quando você precisa parar.
-- Saídas de pista, patinação, subesterço e freios quentes (poucos avisos
-  por sessão).
-- Se você lidera com boa margem, ele lembra de administrar.
-- Punições (drive through, stop and go).
-- Bandeiras azuis: quando você vai levar uma volta ou alcança um
-  retardatário.
-- Chuva, pista molhada ou secando, troca de pneus.
-- Bandeira quadriculada e posição final.
-
-
-7. VOZES DO WINDOWS
--------------------
-O Windows só tem vozes dos idiomas instalados. Para adicionar uma:
-- Configurações > Hora e idioma > Fala > Adicionar vozes, ou
-- abra o PowerShell como administrador e execute UM destes comandos:
-  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~pt-BR~0.0.1.0"
-  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~en-US~0.0.1.0"
-  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~it-IT~0.0.1.0"
-  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~es-ES~0.0.1.0"
-Depois reinicie o PC e escolha a voz no app.
-
-
-8. PROBLEMAS COMUNS
--------------------
-- Barra laranja "SimHub não acessível na porta 8888":
-  abra o SimHub e confira se a memória compartilhada do AMS2 está em
-  "Project CARS 2".
-- O Bob fala com sotaque estranho: a voz escolhida não é do idioma
-  selecionado. Escolha a voz certa em "Voz do engenheiro".
-- O Bob não te entende: fale com clareza, termine com "Câmbio" como
-  última palavra e confira o microfone do Windows. O reconhecimento de
-  voz é um serviço online da Microsoft: precisa de internet.
-- "O Gemini não responde, não fiz nada": confira a chave de API e a
-  conexão, e tente de novo daqui a pouco.
-- Botão LOG: mostra os últimos eventos e abre o arquivo de log
-  completo.
-
-
-9. PRIVACIDADE
---------------
-- Suas perguntas e a telemetria são enviadas ao Google Gemini para
-  gerar as respostas.
-- O reconhecimento de voz usa o serviço online da Microsoft.
-- Sua chave de API fica só no seu PC, no arquivo de configurações em
-  %LOCALAPPDATA%\RaceEngineerAMS2. Não compartilhe essa pasta.
-- O arquivo de log contém o que você falou e os nomes dos outros
-  pilotos.
-
-As traduções para português, espanhol e inglês foram feitas com
-ajuda de ferramentas automáticas: avise se encontrar algum erro.
+10. SE ALGO DER ERRADO
+- Página Registro, "Copiar para o Desktop": envie esse arquivo com duas linhas sobre o que aconteceu, na página onde você baixou o programa. O registro não contém a chave nem os nomes dos outros pilotos, mas contém o que você disse no rádio: leia antes de enviar.
+- As configurações estão em %LOCALAPPDATA%\RaceEngineer3. Para desinstalar, apague essa pasta e o programa.

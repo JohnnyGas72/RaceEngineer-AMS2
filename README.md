@@ -1,101 +1,81 @@
-# Race Engineer for Automobilista 2 (beta)
+# Race 3ngineer for Automobilista 2
 
-**A voice race engineer for Automobilista 2. Ask him anything.**
+**Not a spotter. A race engineer.** Free voice race engineer. New look, no SimHub, nothing to install.
 
 [English](#english) · [Italiano](#italiano) · [Português](#português) · [Español](#español)
 
-⬇️ **[Download](../../releases)**
+⬇️ **[Download Race 3ngineer 3.0](../../releases/tag/v3.0)**
 
-<a href="https://youtu.be/M4Qhl3xobQg"><img src="images/video_thumbnail.png" width="640" alt="Watch the Race Engineer video on YouTube"></a>
+<a href="https://youtu.be/YKCvT2Lo9CA"><img src="https://img.youtube.com/vi/YKCvT2Lo9CA/hqdefault.jpg" width="480" alt="Watch the Race 3ngineer video on YouTube"></a>
 
-▶️ [Watch the video on YouTube · Guarda il video su YouTube](https://youtu.be/M4Qhl3xobQg)
+▶️ [Watch the video on YouTube · Guarda il video su YouTube](https://youtu.be/YKCvT2Lo9CA)
 
 ---
 
 ## English
 
-Race Engineer reads the live telemetry from SimHub, talks to you on the radio and answers your questions using Google Gemini. The engineer is called Bob, but you can rename him.
+Race 3ngineer is the successor of Race Engineer 2.1, rewritten from scratch. You talk to him on the radio, by voice or with a button on your wheel, and he answers out loud.
 
 **What he does**
 
-- Tells you about fuel, gaps, damage, weather, penalties and blue flags.
-- Answers spoken questions on strategy, driving, tyres and setup.
-- Briefs you before each session and gives you a race summary when you ask.
-- Compares your last lap with your best one, corner by corner.
-- Speaks English, Italian, Brazilian Portuguese and Spanish (beta).
+- Gaps, places (in your class too), fuel, tyres, damage, flags, rain, pit calls.
+- Tells you how many litres to load, based on what you really used.
+- Learns from your setup tests, and tells you where you lose time corner by corner.
+- Notices flat-spotted tyres and asks if you want to box.
+- Test programme (beta) for practice.
+- Italian; English, Spanish and Brazilian Portuguese (beta).
 
 **What you need**
 
-- Windows 10 or 11, 64-bit
+- Windows 10 or 11, 64-bit (it uses WebView2, already part of almost every PC)
 - Automobilista 2, with Shared Memory set to "Project CARS 2"
-- [SimHub](https://www.simhubdash.com) running while you drive
-- A microphone and an internet connection
-- A Google AI Studio API key (there is a free tier with usage limits)
+- A microphone and an internet connection for the radio
+- Recommended: a free Google Gemini key (usage limits apply), to talk in your own words
 
-**Install**
+**How to start:** download the zip, unzip it, run `Race3ngineer.exe`. The program is not digitally signed, so Windows may show a warning: *More info*, then *Run anyway*. [English guide](guide/GUIDE_EN.txt).
 
-1. Download the zip from [Releases](../../releases) and unzip it.
-2. Start `RaceEngineer.exe`.
-3. The app is not digitally signed, so Windows may show "Windows protected your PC". Click *More info*, then *Run anyway*.
-4. Follow chapters 1 to 3 of the [English guide](guide/GUIDE_EN.txt).
+**Privacy:** with a Gemini key, your questions and your car's data go to Google, without the names of the other drivers; with a free key Google may use them to improve its products. Speech recognition is done by Microsoft. Your key stays on your PC, encrypted.
 
-**Privacy**
-
-- Your questions and the telemetry are sent to Google Gemini. Voice recognition uses Microsoft's online speech service.
-- Your API key is stored only on your PC. **Never share the folder `%LOCALAPPDATA%\RaceEngineerAMS2` or the file `settings.json`: they contain your key.**
-
-**Found a problem?**
-
-This is a beta, and the translations were machine-assisted, so language mistakes are worth reporting too. Open a report in the [Issues](../../issues) tab with your language, the session and the exact words you said. You can attach the log (LOG button in the app). Issues are public and the log contains what you said and the other drivers' names, so read it first.
+**Found a problem?** Open an [Issue](../../issues) with two lines about what happened and the log (Log page, "Copy to Desktop"). Issues are public and the log contains what you said on the radio, so read it first.
 
 ---
 
 ## Italiano
 
-Race Engineer legge la telemetria in tempo reale da SimHub, ti parla via radio e risponde alle tue domande con Google Gemini. L'ingegnere si chiama Bob, ma puoi cambiargli nome.
+Race 3ngineer è l'erede di Race Engineer 2.1, riscritto da zero. Gli parli alla radio, a voce o con un tasto del volante, e ti risponde.
 
 **Cosa fa**
 
-- Ti informa su carburante, distacchi, danni, meteo, penalità e bandiere blu.
-- Risponde a voce su strategia, guida, gomme e assetto.
-- Fa il briefing prima di ogni sessione e il riepilogo della gara quando glielo chiedi.
-- Confronta l'ultimo giro con il tuo migliore, curva per curva.
-- Parla italiano, inglese, portoghese del Brasile e spagnolo (beta).
+- Distacchi, posizioni (anche di classe), benzina, gomme, danni, bandiere, pioggia, chiamate ai box.
+- Ti dice quanti litri caricare, in base a quello che hai consumato davvero.
+- Impara dalle prove di assetto e ti dice dove perdi tempo curva per curva.
+- Si accorge delle gomme spiattellate e ti chiede se vuoi rientrare.
+- Programma prove (beta) per le libere.
+- Italiano; inglese, spagnolo e portoghese brasiliano (beta).
 
 **Cosa serve**
 
-- Windows 10 o 11 a 64 bit
+- Windows 10 o 11 a 64 bit (usa WebView2, già presente in quasi tutti i PC)
 - Automobilista 2 con la memoria condivisa su "Project CARS 2"
-- [SimHub](https://www.simhubdash.com) aperto mentre guidi
-- Un microfono e una connessione internet
-- Una chiave API di Google AI Studio (c'è un piano gratuito con limiti di utilizzo)
+- Un microfono e una connessione a internet per la radio
+- Consigliata: una chiave gratuita di Google Gemini (con limiti di utilizzo), per parlargli a parole tue
 
-**Installazione**
+**Come iniziare:** scarica lo zip, scompattalo e avvia `Race3ngineer.exe`. Il programma non ha una firma digitale, quindi Windows può mostrare un avviso: *Ulteriori informazioni*, poi *Esegui comunque*. [Guida italiana](guide/GUIDA_IT.txt).
 
-1. Scarica lo zip da [Releases](../../releases) ed estrailo.
-2. Avvia `RaceEngineer.exe`.
-3. L'app non è firmata digitalmente, quindi Windows può mostrare "PC protetto da Windows". Clicca *Ulteriori informazioni*, poi *Esegui comunque*.
-4. Segui i capitoli da 1 a 3 della [guida italiana](guide/GUIDA_IT.txt).
+**Privacy:** con una chiave Gemini, le domande e i dati della tua auto vanno a Google, senza i nomi degli altri piloti; con la chiave gratuita Google può usarli per migliorare i suoi prodotti. Il riconoscimento vocale è di Microsoft. La chiave resta sul tuo PC, cifrata.
 
-**Privacy**
-
-- Le tue domande e la telemetria vengono inviate a Google Gemini. Il riconoscimento vocale usa il servizio online di Microsoft.
-- La chiave API resta solo sul tuo PC. **Non condividere mai la cartella `%LOCALAPPDATA%\RaceEngineerAMS2` né il file `settings.json`: contengono la tua chiave.**
-
-**Hai trovato un problema?**
-
-È una beta: segnala errori e frasi sbagliate nella scheda [Issues](../../issues), indicando la lingua, la sessione e le parole esatte che hai detto. Puoi allegare il log (pulsante LOG nell'app). Le Issues sono pubbliche e il log contiene le frasi che hai detto e i nomi degli altri piloti, quindi rileggilo prima.
+**Hai trovato un problema?** Apri una [segnalazione](../../issues) con due righe su cosa è successo e il registro (pagina Registro, "Copia sul Desktop"). Le segnalazioni sono pubbliche e il registro contiene quello che hai detto alla radio: rileggilo prima.
 
 ---
 
 ## Português
 
-Engenheiro de pista por voz para o Automobilista 2. Baixe o zip em [Releases](../../releases) e siga o [guia em português](guide/GUIA_PT.txt). Encontrou um erro ou uma frase estranha? Avise na aba [Issues](../../issues). Nunca compartilhe o arquivo `settings.json`: ele contém a sua chave de API.
+Engenheiro de pista por voz para o Automobilista 2. Visual novo, sem SimHub e sem instalar nada. [Baixe a versão 3.0](../../releases/tag/v3.0), descompacte e abra `Race3ngineer.exe`. [Guia em português](guide/GUIA_PT.txt). Encontrou um erro ou uma frase estranha? Avise na aba [Issues](../../issues).
 
 ## Español
 
-Ingeniero de pista por voz para Automobilista 2. Descarga el zip en [Releases](../../releases) y sigue la [guía en español](guide/GUIA_ES.txt). ¿Has encontrado un error o una frase rara? Avisa en la pestaña [Issues](../../issues). No compartas nunca el archivo `settings.json`: contiene tu clave de API.
+Ingeniero de pista por voz para Automobilista 2. Nuevo diseño, sin SimHub y sin instalar nada. [Descarga la versión 3.0](../../releases/tag/v3.0), descomprime y ejecuta `Race3ngineer.exe`. [Guía en español](guide/GUIA_ES.txt). ¿Has encontrado un error o una frase rara? Avisa en la pestaña [Issues](../../issues).
 
 ---
 
-Fan-made project, not affiliated with Reiza Studios, SimHub, Google or Microsoft.
+Fan-made project, not affiliated with Reiza Studios, Google or Microsoft.

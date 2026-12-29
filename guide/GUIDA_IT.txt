@@ -1,177 +1,54 @@
-RACE ENGINEER per Automobilista 2 - Guida all'uso (Italiano)
-============================================================
-
-Race Engineer è un ingegnere di pista vocale per Automobilista 2 (AMS2).
-Legge la telemetria in tempo reale da SimHub, ti parla via radio
-(carburante, distacchi, danni, meteo, penalità, bandiere blu...) e
-risponde alle tue domande con Google Gemini.
-L'ingegnere si chiama "Bob" di default.
-
-Lingue: English, Italiano, Português (Brasil), Español (beta).
-È un progetto amatoriale, non collegato a Reiza Studios, SimHub,
-Google o Microsoft.
+﻿RACE 3NGINEER 3.0
+Un ingegnere di pista per Automobilista 2: gli parli alla radio e lui ti risponde a voce.
+Gratuito. Non è un prodotto di Reiza Studios.
 
 
 1. COSA SERVE
--------------
-- Windows 10 o 11 a 64 bit.
-- Automobilista 2 con la memoria condivisa attiva:
-  AMS2 > Opzioni > Sistema > Memoria condivisa = "Project CARS 2".
-- SimHub (gratuito, simhubdash.com), aperto mentre guidi.
-  Race Engineer legge SimHub su http://localhost:8888 (la porta
-  predefinita del server web di SimHub).
-- Un microfono e una connessione internet.
-- Una chiave API gratuita di Google AI Studio (vedi punto 3).
-- Microsoft Edge WebView2 Runtime. È già incluso in Windows 11; su
-  Windows 10, se l'app mostra una finestra vuota, installalo dal sito
-  Microsoft.
-
+- Windows 10 o 11 a 64 bit, Automobilista 2, un microfono.
+- Non serve SimHub né altro: i dati arrivano direttamente dal gioco.
+- Consigliata: la chiave gratuita di Google Gemini. Senza chiave funzionano i messaggi automatici e i comandi rapidi; con la chiave puoi parlargli a parole tue.
 
 2. INSTALLAZIONE
-----------------
-1. Estrai lo zip in una cartella qualsiasi.
-2. Avvia RaceEngineer.exe.
-3. L'app non è firmata digitalmente, quindi Windows può dire
-   "PC protetto da Windows". Clicca "Ulteriori informazioni" >
-   "Esegui comunque". Anche qualche antivirus potrebbe segnalarla.
+- Estrai lo zip in una cartella qualsiasi e avvia Race3ngineer.exe. Non c'è niente da installare.
+- Se Windows mostra "Windows ha protetto il PC", scegli "Ulteriori informazioni" e poi "Esegui comunque": succede perché il programma non ha una firma digitale a pagamento.
+- Se manca Microsoft WebView2, il programma te lo dice e apre la pagina per scaricarlo.
 
-Impostazioni e log sono salvati in:
-%LOCALAPPDATA%\RaceEngineerAMS2
+3. IN AUTOMOBILISTA 2
+- Opzioni, Sistema: imposta Memoria condivisa su "Project CARS 2".
 
+4. PRIMO AVVIO
+- Scegli la lingua, il nome dell'ingegnere, la chiave di Gemini (si può fare dopo) e come chiamarlo: a voce o con un tasto del volante.
+- La chiave si crea su https://aistudio.google.com/apikey con un account Google.
+- In Impostazioni, "Prova il nome" controlla che il microfono capisca il nome che hai scelto.
 
-3. PRIMA CONFIGURAZIONE
------------------------
-1. Lingua: sceglila dal menu in alto a destra.
-2. Nome dell'ingegnere: "Bob" di default. È anche la parola con cui
-   lo chiami.
-3. Chiave API di Google AI Studio:
-   - vai su https://aistudio.google.com, accedi con un account Google
-     e scegli "Get API key";
-   - crea una chiave e incollala nell'app.
-   Google offre un piano gratuito con limiti di utilizzo.
-4. Voce dell'ingegnere: scegli una voce della tua lingua.
-   Se l'elenco mostra solo "Voce predefinita di sistema", Windows non
-   ha voci per quella lingua (vedi capitolo 7).
-5. Velocità, Tono e Volume della voce.
-6. "Auto-Ducking Gioco": abbassa il volume del gioco mentre Bob parla.
-   Se usi Discord, viene silenziato mentre parli con Bob e mentre Bob
-   parla, poi torna come prima (il tuo microfono resta aperto).
+5. ALLA RADIO
+- A voce: di' il nome, fai la domanda e finisci con "Chiudo".
+- Con il tasto del volante: tieni premuto, parla dopo il segnale, lascia.
+- Quando parla da solo senti un segnale all'inizio e uno alla fine.
+- Esempi: "distacchi", "quanta benzina devo mettere?", "dove sto perdendo tempo?", "rientro ai box questo giro", "ho vibrazioni allo sterzo". L'elenco completo è nella pagina Comandi.
 
-Tutto viene salvato in automatico.
+6. PROGRAMMA PROVE (BETA)
+- Digli "voglio iniziare un programma di prove": apre il programma e ascolta le prove una alla volta. Quando hai finito di' "basta". Puoi anche scriverle nel Muretto.
+- Nelle prove libere ti dice quale prova fare, conta i giri buoni e ti avvisa quando ha il dato.
+- Puoi scegliere il posto: "al punto 1 metti la prova assetto", "punto 1 assetto".
+- Puoi dire "a che punto siamo con le prove?", "fatta", "salta questa", "ricominciamo il programma".
 
+7. PROVE ASSETTO: COSÌ IMPARA
+- Nelle prove libere digli cosa fa la macchina e poi "prova assetto". Se non gli dici un difetto, lo cerca lui nei primi giri. Fai tre giri puliti, rientra, fai solo la modifica che ti propone e altri tre giri.
+- Alla fine ti chiede se l'hai fatta e com'è la macchina: rispondi, per esempio, "sì, meglio". Mette insieme tempi, difetto e la tua risposta, e lo salva per quell'auto e quella pista.
+- Da lì in poi propone per primi i rimedi che hanno funzionato e ti avvisa di quelli che hanno peggiorato. Una prova è un indizio, due uguali valgono di più.
+- Puoi dire "cosa hai imparato di questa auto?", "dimentica l'ultima prova", "dimentica le prove assetto".
 
-4. COME PARLARE CON BOB
------------------------
-1. Clicca RADIO (il pulsante diventa rosso: la radio è accesa).
-2. Di' "Bob", poi la domanda, e chiudi con "Chiudo".
-   Esempio: "Bob, quanta benzina devo mettere? Chiudo"
-3. Se non dici "Chiudo", il messaggio parte dopo 15 secondi di
-   silenzio.
+8. COSA ESCE DAL TUO PC
+- Le domande e i dati dell'auto vanno a Google Gemini, senza i nomi degli altri piloti. Con la chiave gratuita Google può usarli per migliorare i suoi prodotti.
+- L'audio del microfono va al riconoscimento vocale di Microsoft.
+- La chiave resta sul tuo PC, cifrata da Windows.
 
-Bob risponde su assetto, guida, strategia, carburante, gomme e meteo
-usando la telemetria. La risposta richiede qualche secondo: prima
-potresti sentire "Attendi".
-Fuori dalla gara puoi chiedergli qualsiasi cosa. In gara, se vai fuori
-tema, ti dice di pensare a correre.
+9. LIMITI NOTI
+- I consigli di assetto vengono da una tabella controllata, ma non sono ancora stati confermati in pista: cambia una cosa alla volta. Impara solo dalle prove assetto, cambia l'ordine dei rimedi e non ne inventa di nuovi.
+- L'ingegnere non può azionare i comandi del gioco.
+- Inglese, spagnolo e portoghese sono in beta: non li ha ancora controllati un madrelingua.
 
-La radio non si riapre da sola: per parlare di nuovo richiama Bob.
-Puoi rispondere senza dire "Bob" solo dopo un incidente forte o danni
-pesanti, quando è lui a farti una domanda.
-
-
-5. COMANDI RAPIDI
------------------
-Hanno una risposta immediata. Se usi altre parole, ci pensa
-l'intelligenza artificiale a capire quale comando vuoi:
-- "Bob, rientro ai box questo giro. Chiudo" -> Bob ti aspetta ai box
-- "Bob, resto in pista. Chiudo"              -> annulla il rientro
-- "Bob, che tempo ho fatto? Chiudo"          -> ultimo giro e migliore
-- "Bob, distacchi. Chiudo"                   -> auto davanti e dietro
-- "Bob, dove sto perdendo tempo? Chiudo"     -> ultimo giro contro il migliore,
-                                                curva per curva
-- "Bob, temperature gomme. Chiudo"           -> le quattro gomme
-- "Bob, quanta benzina devo mettere? Chiudo" -> litri da aggiungere
-- "Bob, riepilogo. Chiudo"                   -> riepilogo dell'ultima gara qui
-- "Bob, pista bagnata / asciutta. Chiudo"    -> segnala lo stato della pista
-- "Bob, silenzio radio. Chiudo"              -> ferma i messaggi automatici
-- "Bob, riattiva avvisi. Chiudo"             -> li riattiva
-- "Bob, riavvia radio. Chiudo"               -> se il microfono non risponde
-- "Bob, azzera memoria. Chiudo"              -> azzera la memoria della sessione
-                                                (i consumi salvati restano)
-- "Bob, niente. Chiudo"                      -> chiude la radio
-
-Assetto (prove libere e qualifica, in gara Bob non lo tocca):
-- descrivi il problema: "Bob, scappa il posteriore in frenata. Chiudo".
-  Bob propone una modifica alla volta; se la frase è vaga ti chiede in
-  che punto della curva succede.
-- "Bob, proviamo altro. Chiudo"              -> il rimedio successivo
-- "Bob, posso modificare pressioni e ala posteriore. Chiudo"
-                                             -> propone solo quelle voci
-- "Bob, controlla le gomme. Chiudo" (ai box) -> pressioni e campanatura
-- "Bob, prova assetto. Chiudo"               -> tre giri, una modifica,
-                                                altri tre giri e confronto
-Sono consigli di partenza: provali sempre in pista.
-
-Dopo un incidente forte Bob ti chiede se stai bene:
-- "Sì, tutto bene" -> ti dice i danni
-- "Aiuto"          -> chiama i soccorsi
-Dopo danni pesanti ti chiede se vuoi continuare:
-- "Rientro" / "Continuo" / "Mi ritiro"
-
-
-6. COSA DICE BOB DA SOLO
-------------------------
-- Briefing di sessione (prove, qualifica, gara), a macchina ferma.
-- Prima del via: quanti litri servono, se ha già i consumi di quell'auto
-  su quella pista (li impara da solo dai tuoi giri).
-- Aggiornamento di gara ogni 5 giri con i distacchi.
-- Posizioni guadagnate o perse, nuovo miglior giro.
-- Strategia carburante e gomme, riserva.
-- Contatti e danni, ruota persa, "Box box" quando devi rientrare.
-- Uscite di pista, pattinamento, sottosterzo e freni caldi (pochi avvisi
-  a sessione).
-- Se sei primo con un buon margine, ti ricorda di gestire.
-- Penalità (drive through, stop and go).
-- Bandiere blu: quando stai per essere doppiato o raggiungi un
-  doppiato.
-- Pioggia, pista bagnata e che si asciuga, cambio gomme.
-- Bandiera a scacchi e posizione finale.
-
-
-7. VOCI DI WINDOWS
-------------------
-Windows ha solo le voci delle lingue installate. Per aggiungerne una:
-- Impostazioni > Ora e lingua > Voce > Aggiungi voci, oppure
-- apri PowerShell come amministratore e lancia UNO di questi comandi:
-  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~it-IT~0.0.1.0"
-  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~en-US~0.0.1.0"
-  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~pt-BR~0.0.1.0"
-  Add-WindowsCapability -Online -Name "Language.TextToSpeech~~~es-ES~0.0.1.0"
-Poi riavvia il PC e scegli la voce nell'app.
-
-
-8. PROBLEMI FREQUENTI
----------------------
-- Barra arancione "SimHub non raggiungibile su porta 8888":
-  avvia SimHub e controlla che in AMS2 la memoria condivisa sia
-  "Project CARS 2".
-- Bob parla con un accento strano: la voce scelta non è della lingua
-  selezionata. Scegline una giusta in "Voce dell Ingegnere".
-- Bob non ti capisce: parla chiaro, chiudi con "Chiudo", controlla il
-  microfono di Windows. Il riconoscimento vocale è un servizio online
-  di Microsoft: serve internet.
-- "Gemini non risponde, non ho fatto niente": controlla la chiave API e
-  la connessione, poi riprova tra poco.
-- Pulsante LOG: mostra gli ultimi eventi e apre il file di log
-  completo.
-
-
-9. PRIVACY
-----------
-- Le tue domande e la telemetria vengono inviate a Google Gemini per
-  generare le risposte.
-- Il riconoscimento vocale usa il servizio online di Microsoft.
-- La chiave API resta solo sul tuo PC, nel file delle impostazioni in
-  %LOCALAPPDATA%\RaceEngineerAMS2. Non condividere quella cartella.
-- Il file di log contiene le frasi che hai detto e i nomi degli altri
-  piloti.
+10. SE QUALCOSA NON VA
+- Pagina Registro, "Copia sul Desktop": manda quel file insieme a due righe su cosa è successo, nella pagina da cui hai scaricato il programma. Il registro non contiene la chiave né i nomi degli altri piloti, ma contiene quello che hai detto alla radio: rileggilo prima di mandarlo.
+- Le impostazioni sono in %LOCALAPPDATA%\RaceEngineer3. Per disinstallare cancella quella cartella e il programma.
