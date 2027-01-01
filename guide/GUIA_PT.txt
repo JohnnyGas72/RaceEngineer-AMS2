@@ -1,4 +1,4 @@
-﻿RACE 3NGINEER 3.0
+﻿RACE 3NGINEER 3.2
 Um engenheiro de pista para o Automobilista 2: você fala com ele pelo rádio e ele responde com voz.
 Gratuito. Não é um produto da Reiza Studios.
 
@@ -24,6 +24,7 @@ Gratuito. Não é um produto da Reiza Studios.
 5. NO RÁDIO
 - Com a voz: diga o nome, faça a pergunta e termine com "Câmbio".
 - Com o botão do volante: segure, fale depois do sinal e solte.
+- Fale pronunciando bem as palavras, principalmente os números. A voz é transcrita pelo reconhecimento de voz da Microsoft, não pelo app: se uma palavra sair errada, ele responde à palavra errada. Na Mureta você lê o que foi ouvido.
 - Quando ele fala por conta própria, você ouve um sinal no começo e outro no fim.
 - Exemplos: "diferenças", "quanto combustível preciso colocar?", "onde estou perdendo tempo?", "vou para os boxes nesta volta", "o volante está vibrando". A lista completa está na página Comandos.
 
@@ -46,9 +47,20 @@ Gratuito. Não é um produto da Reiza Studios.
 
 9. LIMITES CONHECIDOS
 - Os conselhos de acerto vêm de uma tabela conferida, mas ainda não foram confirmados na pista: mude uma coisa de cada vez. Ele aprende só com os testes de acerto, muda a ordem das soluções e não inventa outras.
-- O engenheiro não pode acionar os controles do jogo.
-- Inglês, espanhol e português estão em beta: nenhum falante nativo os revisou ainda. Correções são muito bem-vindas.
+- A parada preparada pelo engenheiro (beta) por enquanto só funciona com o app em italiano ou em inglês, e só para combustível e reparos, não para pneus. Em português é você quem prepara a parada no jogo: veja o ponto 11.
+- Inglês, espanhol e português estão em beta: nenhum falante nativo os revisou ainda. Se uma frase soar estranha ou se ele não entender alguma coisa, conte o que você disse e o que ele respondeu.
 
 10. SE ALGO DER ERRADO
 - Página Registro, "Copiar para o Desktop": envie esse arquivo com duas linhas sobre o que aconteceu, na página onde você baixou o programa. O registro não contém a chave nem os nomes dos outros pilotos, mas contém o que você disse no rádio: leia antes de enviar.
 - As configurações estão em %LOCALAPPDATA%\RaceEngineer3. Para desinstalar, apague essa pasta e o programa.
+
+11. PARADA PREPARADA PELO ENGENHEIRO (BETA)
+- ATENÇÃO: FUNCIONA SÓ COM O APP EM ITALIANO OU EM INGLÊS. Com o app em português esta opção não aparece. Para usá-la, mude o idioma em Configurações e fale com ele nesse idioma. O português vem depois. Os nomes e as frases abaixo são os do app em inglês.
+- É opcional e vem desligada. Ligue em Settings, Pit stop, "Let the engineer prepare the stop". Na Mureta (Pit wall) escolha Automatic ou Manual.
+- O engenheiro aperta por você as teclas do menu ICM. No AMS2, nos controles (Edit Assignments, Gameplay), atribua aos comandos ICM as mesmas teclas que você vê nessa página e salve. Nas opções, Gameplay, Display: ICM Reset On Exit em Default Page, ICM Auto-Close em 10 Seconds.
+- A partir daí os botões do volante para o ICM passam pelo app: atribua-os na mesma página. Eles só funcionam com o app aberto e esta opção ligada. Se você desligar, coloque os botões de volta no AMS2.
+- Com o carro parado, fora da corrida, use "Try it" para conferir se tudo funciona.
+- Depois fale: "put in 30 litres" (coloca 30 litros), "how much fuel do I put in?" (quanto combustível coloco?), "I'm coming in" (vou para os boxes), "repair the damage" (conserta os danos), "fuel and repairs" (combustível e reparos), "cancel the pit stop" (cancela a parada).
+- Você pode escolher a volta, também junto com os litros: "box on lap 12" (parada na volta 12), "box in two laps with 15 litres" (parada daqui a duas voltas com 15 litros). Nessa volta ele lembra você e chama a parada no AMS2 sozinho.
+- Se foi você quem pediu os litros, ou se já está voltando aos boxes, e não responde quando ele pede confirmação, ele pergunta mais uma vez e depois de uns 10 segundos decide sozinho: o combustível necessário, ou todos os reparos. Ele avisa você: não é um erro.
+- O que você diz é feito, o que você não diz é zerado. Os pneus, por enquanto, é você quem ajusta. Durante a corrida o AMS2 deve ficar como a janela em primeiro plano.

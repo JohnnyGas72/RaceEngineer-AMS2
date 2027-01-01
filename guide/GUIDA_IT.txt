@@ -1,4 +1,4 @@
-﻿RACE 3NGINEER 3.0
+﻿RACE 3NGINEER 3.2
 Un ingegnere di pista per Automobilista 2: gli parli alla radio e lui ti risponde a voce.
 Gratuito. Non è un prodotto di Reiza Studios.
 
@@ -24,6 +24,7 @@ Gratuito. Non è un prodotto di Reiza Studios.
 5. ALLA RADIO
 - A voce: di' il nome, fai la domanda e finisci con "Chiudo".
 - Con il tasto del volante: tieni premuto, parla dopo il segnale, lascia.
+- Parla scandendo bene le parole, soprattutto i numeri. La voce viene trascritta dal riconoscimento vocale di Microsoft, non dall'app: se una parola è scritta male, lui risponde alla parola sbagliata. Nel Muretto leggi cosa è stato sentito.
 - Quando parla da solo senti un segnale all'inizio e uno alla fine.
 - Esempi: "distacchi", "quanta benzina devo mettere?", "dove sto perdendo tempo?", "rientro ai box questo giro", "ho vibrazioni allo sterzo". L'elenco completo è nella pagina Comandi.
 
@@ -46,9 +47,19 @@ Gratuito. Non è un prodotto di Reiza Studios.
 
 9. LIMITI NOTI
 - I consigli di assetto vengono da una tabella controllata, ma non sono ancora stati confermati in pista: cambia una cosa alla volta. Impara solo dalle prove assetto, cambia l'ordine dei rimedi e non ne inventa di nuovi.
-- L'ingegnere non può azionare i comandi del gioco.
-- Inglese, spagnolo e portoghese sono in beta: non li ha ancora controllati un madrelingua.
+- La sosta preparata dall'ingegnere (beta) per ora imposta benzina e riparazioni, non le gomme, e funziona con l'app in italiano e in inglese.
+- Inglese, spagnolo e portoghese sono in beta: non li ha ancora controllati un madrelingua. Se una frase suona strana o non capisce qualcosa, scrivimi cosa hai detto e cosa ha risposto.
 
 10. SE QUALCOSA NON VA
 - Pagina Registro, "Copia sul Desktop": manda quel file insieme a due righe su cosa è successo, nella pagina da cui hai scaricato il programma. Il registro non contiene la chiave né i nomi degli altri piloti, ma contiene quello che hai detto alla radio: rileggilo prima di mandarlo.
 - Le impostazioni sono in %LOCALAPPDATA%\RaceEngineer3. Per disinstallare cancella quella cartella e il programma.
+
+11. SOSTA PREPARATA DALL'INGEGNERE (BETA)
+- È facoltativa e spenta di partenza. Si accende in Impostazioni, Sosta, "Fai preparare la sosta all'ingegnere". Nel Muretto scegli Automatico o Manuale.
+- L'ingegnere preme per te i tasti del menu ICM. In AMS2, nei comandi (Edit Assignments, Gameplay), assegna ai comandi ICM gli stessi tasti che vedi in quella pagina e salva. Nelle opzioni Gameplay, Display: ICM Reset On Exit su Default Page, ICM Auto-Close su 10 Seconds.
+- Da quel momento i pulsanti del volante per l'ICM passano dall'app: assegnali nella stessa pagina. Funzionano solo con l'app aperta e la voce accesa. Se la spegni, rimetti i pulsanti in AMS2.
+- Con l'auto ferma, fuori dalla gara, usa "Prova" per controllare che tutto funzioni.
+- Poi parla: "metti 30 litri", "quanta benzina metto?", "rientro ai box", "ripara i danni", "benzina e danni", "annulla il pit".
+- Puoi scegliere il giro, anche insieme ai litri: "rientro al giro 12", "rientro tra due giri e metti 15 litri". A quel giro te lo ricorda e chiama la sosta in AMS2 da solo.
+- Se i litri li hai chiesti tu, o stai già rientrando, e non rispondi a una conferma, te la richiede una volta e dopo circa 10 secondi decide da solo: la benzina che serve, o tutte le riparazioni. Te lo dice: non è un errore.
+- Quello che nomini si fa, quello che non nomini si azzera. Le gomme per ora le imposti tu. Durante la gara AMS2 deve restare la finestra in primo piano.

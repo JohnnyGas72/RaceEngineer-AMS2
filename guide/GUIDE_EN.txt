@@ -1,4 +1,4 @@
-﻿RACE 3NGINEER 3.0
+﻿RACE 3NGINEER 3.2
 A race engineer for Automobilista 2: you talk to him on the radio and he answers out loud.
 Free. Not a Reiza Studios product.
 
@@ -24,6 +24,7 @@ Free. Not a Reiza Studios product.
 5. ON THE RADIO
 - By voice: say the name, ask, and finish with "Over".
 - With the wheel button: hold it, speak after the tone, let go.
+- Speak clearly and pronounce every word well, above all the numbers: "thirteen" and "thirty" sound alike. Your voice is turned into text by Microsoft's speech recognition, not by this app: if a word is written down wrong, he answers the wrong word. On the Pit wall you can read what was heard.
 - When he calls you by himself you hear a tone at the beginning and one at the end.
 - Examples: "gaps", "how much fuel do I need?", "where am I losing time?", "I'm pitting this lap", "the steering wheel is vibrating". The full list is on the Commands page.
 
@@ -46,9 +47,19 @@ Free. Not a Reiza Studios product.
 
 9. KNOWN LIMITS
 - The setup advice comes from a checked table, but it has not been confirmed on track yet: change one thing at a time. He learns only from the setup tests, he changes the order of the fixes and does not make up new ones.
-- The engineer cannot operate the controls of the game.
-- English, Spanish and Portuguese are in beta: no native speaker has checked them yet. Corrections are very welcome.
+- The stop prepared by the engineer (beta) sets fuel and repairs for now, not tyres, and works with the app in English and in Italian.
+- English, Spanish and Portuguese are in beta: no native speaker has checked them yet. If a phrase sounds odd or he does not understand something, please tell me what you said and what he answered.
 
 10. IF SOMETHING GOES WRONG
 - Log page, "Copy to Desktop": send that file with a couple of lines about what happened, on the page where you downloaded the program. The log does not contain your key or the names of the other drivers, but it does contain what you said on the radio: read it before sending it.
 - The settings are in %LOCALAPPDATA%\RaceEngineer3. To uninstall, delete that folder and the program.
+
+11. PIT STOP PREPARED BY THE ENGINEER (BETA)
+- It is optional and off by default. Turn it on in Settings, Pit stop, "Let the engineer prepare the stop". On the Pit wall choose Automatic or Manual.
+- The engineer presses the keys of the ICM menu for you. In AMS2, in the controls (Edit Assignments, Gameplay), assign to the ICM commands the same keys you see on that page and save. In the options, Gameplay, Display: ICM Reset On Exit on Default Page, ICM Auto-Close on 10 Seconds.
+- From then on the wheel buttons for the ICM go through the app: assign them on the same page. They work only while the app is open and this is switched on. If you switch it off, put the buttons back in AMS2.
+- With the car stopped, not in a race, use "Try it" to check that everything works.
+- Then talk: "put in 30 litres", "how much fuel do I put in?", "I'm coming in", "repair the damage", "fuel and repairs", "cancel the pit stop".
+- You can choose the lap, together with the litres if you like: "box on lap 12", "box in two laps with 15 litres". On that lap he reminds you and calls the stop in AMS2 by himself.
+- If you asked for the litres yourself, or you are already coming in, and you do not answer when he asks you to confirm, he asks once more and after about 10 seconds he decides by himself: the fuel you need, or all the repairs. He tells you: it is not a bug.
+- What you name is done, what you do not name is cleared. For now you set the tyres yourself. During the race AMS2 must stay the window in front.

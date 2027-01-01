@@ -1,4 +1,4 @@
-﻿RACE 3NGINEER 3.0
+﻿RACE 3NGINEER 3.2
 Un ingeniero de pista para Automobilista 2: le hablas por la radio y te responde con voz.
 Gratis. No es un producto de Reiza Studios.
 
@@ -24,6 +24,7 @@ Gratis. No es un producto de Reiza Studios.
 5. EN LA RADIO
 - Con la voz: di el nombre, haz la pregunta y termina con "Cierro".
 - Con el botón del volante: mantenlo pulsado, habla después del tono y suelta.
+- Habla vocalizando bien, sobre todo los números. La voz la transcribe el reconocimiento de voz de Microsoft, no la app: si una palabra queda mal escrita, él responde a la palabra equivocada. En el Muro puedes leer lo que se ha oído.
 - Cuando habla por su cuenta oyes un tono al principio y otro al final.
 - Ejemplos: "diferencias", "¿cuánto combustible necesito?", "¿dónde estoy perdiendo tiempo?", "entro en boxes", "me vibra el volante". La lista completa está en la página Comandos.
 
@@ -46,9 +47,20 @@ Gratis. No es un producto de Reiza Studios.
 
 9. LÍMITES CONOCIDOS
 - Los consejos de reglaje salen de una tabla revisada, pero todavía no se han confirmado en pista: cambia una cosa cada vez. Aprende solo de las pruebas de reglaje, cambia el orden de las soluciones y no inventa otras nuevas.
-- El ingeniero no puede accionar los mandos del juego.
-- Inglés, español y portugués están en beta: todavía no los ha revisado un hablante nativo. Las correcciones son bienvenidas.
+- La parada preparada por el ingeniero (beta) por ahora solo funciona con la app en italiano o en inglés, y solo para combustible y reparaciones, no para neumáticos. En español la parada la preparas tú en el juego: mira el punto 11.
+- Inglés, español y portugués están en beta: todavía no los ha revisado un hablante nativo. Si una frase suena rara o no entiende algo, cuéntame qué has dicho y qué ha respondido.
 
 10. SI ALGO NO VA
 - Página Registro, "Copiar al Escritorio": envía ese archivo con dos líneas sobre lo que ha pasado, en la página donde descargaste el programa. El registro no contiene la clave ni los nombres de los otros pilotos, pero sí lo que has dicho por la radio: léelo antes de enviarlo.
 - Los ajustes están en %LOCALAPPDATA%\RaceEngineer3. Para desinstalar, borra esa carpeta y el programa.
+
+11. PARADA PREPARADA POR EL INGENIERO (BETA)
+- ATENCIÓN: FUNCIONA SOLO CON LA APP EN ITALIANO O EN INGLÉS. Con la app en español esta opción no aparece. Para usarla, cambia el idioma en Ajustes y háblale en ese idioma. El español llegará después. Los nombres y las frases de abajo son los de la app en inglés.
+- Es opcional y viene desactivada. Se enciende en Settings, Pit stop, "Let the engineer prepare the stop". En el Muro (Pit wall) elige Automatic o Manual.
+- El ingeniero pulsa por ti las teclas del menú ICM. En AMS2, en los controles (Edit Assignments, Gameplay), asigna a los comandos ICM las mismas teclas que ves en esa página y guarda. En las opciones, Gameplay, Display: ICM Reset On Exit en Default Page, ICM Auto-Close en 10 Seconds.
+- Desde entonces los botones del volante para el ICM pasan por la app: asígnalos en la misma página. Solo funcionan con la app abierta y esta opción encendida. Si la apagas, vuelve a poner los botones en AMS2.
+- Con el coche parado, fuera de la carrera, usa "Try it" para comprobar que todo funciona.
+- Luego habla: "put in 30 litres" (pon 30 litros), "how much fuel do I put in?" (¿cuánto combustible pongo?), "I'm coming in" (entro en boxes), "repair the damage" (repara los daños), "fuel and repairs" (combustible y reparaciones), "cancel the pit stop" (cancela la parada).
+- Puedes elegir la vuelta, también junto con los litros: "box on lap 12" (parada en la vuelta 12), "box in two laps with 15 litres" (parada dentro de dos vueltas con 15 litros). En esa vuelta te lo recuerda y pide la parada en AMS2 él solo.
+- Si los litros los has pedido tú, o ya estás entrando en boxes, y no respondes cuando te pide confirmación, te lo pregunta otra vez y tras unos 10 segundos decide él solo: el combustible que hace falta, o todas las reparaciones. Te lo dice: no es un error.
+- Lo que nombras se hace, lo que no nombras se pone a cero. Los neumáticos por ahora los pones tú. Durante la carrera AMS2 debe seguir siendo la ventana en primer plano.
